@@ -9,13 +9,13 @@
 [![Difficulty](https://img.shields.io/badge/Difficulty-Easy%20%E2%80%93%20Medium-2ea44f?style=for-the-badge)](#machine-specifications)
 [![Methodology](https://img.shields.io/badge/Report-PTES%20%2F%20NIST%20SP%20800--115-0078D4?style=for-the-badge)](./walkthrough/Cybertron_Boot2Root_CTF_Writeup.pdf)
 
-[⬇️ Download VM (`cybertron.ova`)](https://drive.google.com/file/d/1r00uACU6RyHpibPhXWfHBYUunedo6ICt/view?usp=sharing) • [📄 Official Pentest Walkthrough (PDF)](./walkthrough/Cybertron_Boot2Root_CTF_Writeup.pdf) • [🚀 Setup Guide](#lab-setup--installation) • [💡 Progressive Hints](#progressive-hints-spoiler-protected)
+[⬇️ Download VM (`cybertron.ova`)](https://drive.google.com/file/d/1r00uACU6RyHpibPhXWfHBYUunedo6ICt/view?usp=sharing) • [📄 Official Pentest Walkthrough (PDF)](./walkthrough/Cybertron_Boot2Root_CTF_Writeup.pdf) • [🚀 Setup Guide](#lab-setup-and-installation) • [💡 Progressive Hints](#progressive-hints)
 
 </div>
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 **Cybertron** is a standalone, Transformers-themed **Boot2Root Capture The Flag (CTF)** virtual machine engineered from scratch to demonstrate end-to-end offensive security engineering, vulnerability chaining, and defensive remediation.
 
@@ -23,7 +23,7 @@ Rather than relying on obscure zero-days, Cybertron models five real-world misco
 
 ---
 
-## 🖥️ Machine Specifications
+## Machine Specifications
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -37,7 +37,7 @@ Rather than relying on obscure zero-days, Cybertron models five real-world misco
 
 ---
 
-## 🎯 Skills & Security Concepts Demonstrated
+## Skills and Security Concepts Demonstrated
 
 This lab was designed and documented to reflect practical **Vulnerability Assessment and Penetration Testing (VAPT)** workflows:
 
@@ -50,7 +50,7 @@ This lab was designed and documented to reflect practical **Vulnerability Assess
 
 ---
 
-## ⬇️ Download
+## Download
 
 Download the pre-configured VirtualBox image directly from Google Drive:
 
@@ -61,7 +61,7 @@ Download the pre-configured VirtualBox image directly from Google Drive:
 
 ---
 
-## 🚀 Lab Setup & Installation
+## Lab Setup and Installation
 
 ### Prerequisites
 * [Oracle VirtualBox](https://www.virtualbox.org/) (recommended hypervisor)
@@ -83,7 +83,7 @@ Download the pre-configured VirtualBox image directly from Google Drive:
 
 ---
 
-## 🧩 Attack Surface Overview
+## Attack Surface Overview
 
 Without spoiling the solution, players will interact with the following exposed services:
 
@@ -96,7 +96,7 @@ Without spoiling the solution, players will interact with the following exposed 
 
 ---
 
-## 💡 Progressive Hints (Spoiler-Protected)
+## Progressive Hints
 
 Stuck on a stage? Expand one hint at a time:
 
@@ -130,7 +130,7 @@ Once logged in as the low-privileged user, check what commands you can execute w
 
 ---
 
-## 📄 Official Walkthrough & Penetration Test Report
+## Official Walkthrough and Penetration Test Report
 
 A complete, engagement-style penetration testing report—covering scope, terminal outputs, screenshots, flag verification, and an executive remediation table—is available here:
 
@@ -146,7 +146,7 @@ For blue-team reviewers and hiring managers, the accompanying report maps every 
 
 ---
 
-## 👨‍💻 Author & Contact
+## Author and Contact
 
 **Dinesh Jillala** — *Cybersecurity & VAPT Enthusiast*
 
